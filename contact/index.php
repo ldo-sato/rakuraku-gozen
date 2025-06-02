@@ -1,0 +1,89 @@
+<?php
+define('INDEX', 0);
+define('PAGE', 'contact');
+include_once('../function.php');
+include_once('../form-header.php');
+?>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ - 高齢者施設向け完全調理済み食材 らくらく御膳</title>
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<link rel="stylesheet" id="font-awesome-css"  href="<?php bloginfo('url'); ?>/font-awesome-4.3.0/css/font-awesome.min.css" type="text/css" media="all" />
+<link href="<?php bloginfo('url'); ?>/css/style.css" rel="stylesheet" type="text/css" />
+<script src="<?php bloginfo('url'); ?>/_js/ga.js" type="text/javascript"></script>
+
+<!-- Global site tag (gtag.js) - Google AdWords: 973663232 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-973663232"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-973663232');
+  gtag('config', 'G-3TEGFSNK31');
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P3XFNG8');</script>
+<!-- End Google Tag Manager -->
+<script async src="https://s.yimg.jp/images/listing/tool/cv/ytag.js"></script>
+<script>
+window.yjDataLayer = window.yjDataLayer || [];
+function ytag() { yjDataLayer.push(arguments); }
+ytag({"type":"ycl_cookie", "config":{"ycl_use_non_cookie_storage":true}});
+</script>
+<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head>
+<body class="page-home">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3XFNG8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="page">
+<?php include('../header.php'); ?>
+<div id="content-header" style="background-image: url(../img/page_title/contact.jpg);">
+	<div class="container">
+		<h1 class="heading">お問い合わせ</h1>
+	</div>
+</div>
+<div class="form-container content-content">
+	<div class="container">
+<?php if(CONFIRM == 0): ?>
+		<div class="contact-header">
+		<p>らくらく御膳に関するお問い合わせ、ご相談、お見積りをご希望の方は、お電話または下記フォームからご気軽にお問い合わせください。<br>
+			フォームから資料請求をご希望の方は、質問・お問い合わせ欄に「資料請求希望」とご記入ください。<br>
+			また、<a href="<?php bloginfo('url'); ?>/faq/">よくある質問はこちら</a>にご用意しておりますのでご利用ください。</p>
+			<p><strong><span class="underline">SkypeやZOOMなどWeb商談を行っております。お気軽にお問い合わせください。</span></strong></p>
+		</div>
+		<div class="h2 heading-level-2">お電話でのお問い合わせ</div>
+	<?php include('../contact-tel.php'); ?>
+		<div class="h2 heading-level-2">フォームでのお問い合わせ</div>
+<?php endif; ?>
+<?php include('../form.php'); ?>
+	</div>
+</div>
+<?php include('../footer.php'); ?>
+</div><!-- #page -->
+<div id="back-top"><a href="#page"><span class="fa fa-angle-up"></span></a></div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="<?php bloginfo('url'); ?>/js/jquery.smoothScroll.js" type="text/javascript"></script>
+<script src="<?php bloginfo('url'); ?>/js/jquery.scrolldepth.min.js" type="text/javascript"></script>
+<script src="<?php bloginfo('url'); ?>/js/jquery.rakuraku-gozen.js" type="text/javascript"></script>
+<?php include('../form-js.php'); ?>
+<script type="text/javascript">var Kairos3Tracker = "aiservice";</script><script type="text/javascript" charset="utf-8" src="//c.k3r.jp"></script>
+<script src="//sitest.jp/tracking/sitest_js?p=5d75a01fd924d" async></script>
+</body>
+</html>

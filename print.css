@@ -1,0 +1,19 @@
+body {
+  background:#fff;
+}
+.content #header {
+  background:#fff;
+}
+#main {
+  background:#fff;
+}
+#footer {
+  background:#fff;
+}
+#products .item {
+  width:655px;
+  float:none;
+}
+#products dd.body {
+  width:490px;
+}
