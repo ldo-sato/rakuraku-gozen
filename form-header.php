@@ -49,7 +49,7 @@ $spams = array(
   'tomo-e.co.jp',
   'barrierfree.co.jp',
   'suprole.com',
-
+  'my-trading-inc.com',
 );
 foreach($spams as $spam) {
 //  if(strpos($email,'tapista.jp') !== false) {
