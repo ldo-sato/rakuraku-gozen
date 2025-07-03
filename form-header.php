@@ -51,6 +51,7 @@ $spams = array(
   'suprole.com',
   'my-trading-inc.com',
   'tankpub.co.jp',
+  'dym.jp',
 );
 foreach($spams as $spam) {
 //  if(strpos($email,'tapista.jp') !== false) {
