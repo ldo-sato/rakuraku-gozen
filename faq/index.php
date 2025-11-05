@@ -171,5 +171,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="<?php bloginfo('url'); ?>/js/jquery.rakuraku-gozen.js" type="text/javascript"></script>
 <script src="//sitest.jp/tracking/sitest_js?p=5d75a01fd924d" async></script>
 <script type="text/javascript">var Kairos3Tracker = "aiservice";</script><script type="text/javascript" charset="utf-8" src="//c.k3r.jp"></script>
+<!-- HM TAG -->
+<script type="text/javascript">
+!function(){var t=Date.now().toString();if(/[?&]hm_ct=59a21381d77be53e9efff29c3872187b/.test(location.search)){var e=document.createElement("script");e.type="text/javascript",e.src="https://contents-lb01.hm-f.jp/common_tag.js?t="+t,e.async=!0,document.head.appendChild(e)}}();</script>
+<script type="module">
+import haihaiInquiryPopupClient from 'https://form-gw.hm-f.jp/js/haihai.inquiry_popup.client.js';haihaiInquiryPopupClient.create({baseUrl:"https://form-gw.hm-f.jp", commonTagCode:"59a21381d77be53e9efff29c3872187b"});</script>
+<!-- HM TAG -->
+ <!-- HM TAG -->
+<script type="text/javascript">
+!function(t){var e="59a21381d77be53e9efff29c3872187b";if(t.cookie.split(";").some((function(t){var r=t.trim().split("=");return"_hmcc_"===r[0].substring(0,6)&&r[1]===e}))){var r=t.createElement("script");r.type="text/javascript",r.src="https://contents-lb01.hm-f.jp/pv.js?t="+Date.now(),r.async=!0,r._hmPvTagInfo={server:"https://br-a06.hm-f.jp",cm:e,pv:"473294918690a9bf0f16513.51278894"},t.head.appendChild(r)}}(document);</script>
+<!-- HM TAG -->
 </body>
 </html>

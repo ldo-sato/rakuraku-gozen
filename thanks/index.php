@@ -215,5 +215,11 @@ rt_tracktag();
 }(function(){}));
 </script>
 <?php endif; ?>
+<!-- HM TAG -->
+<script type="text/javascript">
+!function(){var t=Date.now().toString();if(/[?&]hm_ct=59a21381d77be53e9efff29c3872187b/.test(location.search)){var e=document.createElement("script");e.type="text/javascript",e.src="https://contents-lb01.hm-f.jp/common_tag.js?t="+t,e.async=!0,document.head.appendChild(e)}}();</script>
+<script type="module">
+import haihaiInquiryPopupClient from 'https://form-gw.hm-f.jp/js/haihai.inquiry_popup.client.js';haihaiInquiryPopupClient.create({baseUrl:"https://form-gw.hm-f.jp", commonTagCode:"59a21381d77be53e9efff29c3872187b"});</script>
+<!-- HM TAG -->
 </body>
 </html>
