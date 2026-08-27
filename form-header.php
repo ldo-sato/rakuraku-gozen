@@ -24,6 +24,7 @@ if(isset($_SERVER['HTTP_REFERER']) && strpos($_SERVER['HTTP_REFERER'],$referer_c
 }
 // 営業メールは送信しない
 $spams = array(
+  'example.com',
   'tapista.jp',
   'shinsei-fs.co.jp',
   'hanei-co.jp',
@@ -59,6 +60,10 @@ foreach($spams as $spam) {
     $referer_check = 0;
   }
 }
+# Eメールの形式になっているかチェック
+if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $referer_check = 0;
+}
 if($referer_check && 
   (
     ( PAGE == 'entry-sample' && $name && $email && $tel && $confirm )
@@ -86,8 +91,8 @@ if($referer_check &&
   }
 
   //$to_mail = 'hiro4rock@yahoo.co.jp'; // 送信先メールアドレス
-  //$to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp,kouyama@ai-service.jp,takagi@ai-service.jp,atsuya.sakano@cinc-j.co.jp,kosako2012@gmail.com,h.sato@ldo.buzz'; // 送信先メールアドレス
-  $to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp,atsuya.sakano@cinc-j.co.jp,h.sato@ldo.buzz'; // 送信先メールアドレス
+  //$to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp,kouyama@ai-service.jp,takagi@ai-service.jp,masahiro.yoshii@cinc-j.co.jp,kosako2012@gmail.com,h.sato@ldo.buzz'; // 送信先メールアドレス
+  $to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp,h.sato@ldo.buzz'; // 送信先メールアドレス
   //$from_mail = 'info@ai-service.jp'; // 送信元メールアドレス
   $from_mail = 'kosako@ai-service.jp'; // 送信元メールアドレス
 
@@ -112,7 +117,10 @@ if($referer_check &&
   $headers .= "MIME-Version: 1.0\r\n";
   $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
   $headers .= "Content-Transfer-Encoding: 8bit\r\n";
-  mb_send_mail($to, $subject, $mail_body, $headers);
+  $ip   = $_SERVER['REMOTE_ADDR'] ?? 'unknown';
+  $ua   = $_SERVER['HTTP_USER_AGENT'] ?? 'unknown';
+  $mail_admin = "\r\n送信者IP: {$ip}\nUser-Agent: {$ua}\r\n";
+  mb_send_mail($to, $subject, $mail_body . $mail_admin, $headers);
 
   $ldo_mail_body = '以下の内容を受け付けました'."\r\n"."\r\n";
   if($cook) { $ldo_mail_body .= '現在の食事形態：'.implode(',', (array) $cook)."\r\n"; }

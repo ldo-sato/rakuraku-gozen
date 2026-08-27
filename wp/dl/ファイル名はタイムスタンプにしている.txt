@@ -1,0 +1,2 @@
+https://www.bad-company.jp/timestamp
+このサイトのタイムスタンプ(秒)の値をつかった。

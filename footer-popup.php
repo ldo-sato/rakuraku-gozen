@@ -47,6 +47,7 @@
       <nav>
         <ul class="clearfix">
           <li><a href="<?php bloginfo('url'); ?>/entry-sample/">無料試食のお申し込み</a></li>
+          <li><a href="<?php bloginfo('url'); ?>/wp/">お役立ち資料</a></li>
           <li><a href="<?php bloginfo('url'); ?>/entry/">購入のお申し込み</a></li>
           <li><a href="<?php bloginfo('url'); ?>/faq/">よくある質問</a></li>
         </ul>
@@ -84,10 +85,12 @@
           <li><a href="<?php bloginfo('url'); ?>/">HOME</a></li>
           <li><a href="<?php bloginfo('url'); ?>/about/">らくらく御膳とは</a></li>
           <li><a href="<?php bloginfo('url'); ?>/voice/">ご利用者様の声</a></li>
+          <li><a href="<?php bloginfo('url'); ?>/voice/">よくある質問</a></li>
           <li><a href="<?php bloginfo('url'); ?>/flow/">お申込みからお届けまで</a></li>
           <li><a href="<?php bloginfo('url'); ?>/company/">企業情報</a></li>
           <li><a href="<?php bloginfo('url'); ?>/contact/">お問い合わせ</a></li>
           <li><a href="<?php bloginfo('url'); ?>/entry-sample/">無料試食のお申し込み</a></li>
+          <li><a href="<?php bloginfo('url'); ?>/wp/">お役立ち資料</a></li>
           <li><a href="<?php bloginfo('url'); ?>/entry/">購入のお申し込み</a></li>
         <li class="tel"><a href="tel:0120186969"><small>ご質問・お問い合わせ</small> <span class="fa fa-phone"></span> 0120-18-6969</a></li>
       </ul>
@@ -156,6 +159,12 @@
       <picture>
         <source media="(min-width: 1700px)" srcset="<?php bloginfo('url'); ?>/img/float_cta_right_250.jpg">
         <img src="<?php bloginfo('url'); ?>/img/float_cta_right.jpg" alt="無料試食" class="">
+      </picture>
+    </a>
+    <a href="<?php bloginfo('url'); ?>/wp/">
+      <picture>
+        <source media="(min-width: 1700px)" srcset="<?php bloginfo('url'); ?>/img/float_cta_right-wp.jpg">
+        <img src="<?php bloginfo('url'); ?>/img/float_cta_right-wp_250.jpg" alt="お役立ち資料ダウンロード" class="">
       </picture>
     </a>
     <div class="close">
