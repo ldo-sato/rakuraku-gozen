@@ -85,7 +85,7 @@
           <li><a href="<?php bloginfo('url'); ?>/">HOME</a></li>
           <li><a href="<?php bloginfo('url'); ?>/about/">らくらく御膳とは</a></li>
           <li><a href="<?php bloginfo('url'); ?>/voice/">ご利用者様の声</a></li>
-          <li><a href="<?php bloginfo('url'); ?>/voice/">よくある質問</a></li>
+          <li><a href="<?php bloginfo('url'); ?>/faq/">よくある質問</a></li>
           <li><a href="<?php bloginfo('url'); ?>/flow/">お申込みからお届けまで</a></li>
           <li><a href="<?php bloginfo('url'); ?>/company/">企業情報</a></li>
           <li><a href="<?php bloginfo('url'); ?>/contact/">お問い合わせ</a></li>
