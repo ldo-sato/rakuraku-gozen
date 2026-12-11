@@ -92,7 +92,7 @@ if($referer_check &&
 
   //$to_mail = 'hiro4rock@yahoo.co.jp'; // 送信先メールアドレス
   //$to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp,kouyama@ai-service.jp,takagi@ai-service.jp,masahiro.yoshii@cinc-j.co.jp,kosako2012@gmail.com,h.sato@ldo.buzz'; // 送信先メールアドレス
-  $to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp,h.sato@ldo.buzz'; // 送信先メールアドレス
+  $to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp'; // 送信先メールアドレス
   //$from_mail = 'info@ai-service.jp'; // 送信元メールアドレス
   $from_mail = 'kosako@ai-service.jp'; // 送信元メールアドレス
 
@@ -122,11 +122,13 @@ if($referer_check &&
   $mail_admin = "\r\n送信者IP: {$ip}\nUser-Agent: {$ua}\r\n";
   mb_send_mail($to, $subject, $mail_body . $mail_admin, $headers);
 
+  /*
   $ldo_mail_body = '以下の内容を受け付けました'."\r\n"."\r\n";
   if($cook) { $ldo_mail_body .= '現在の食事形態：'.implode(',', (array) $cook)."\r\n"; }
   if($facility) { $ldo_mail_body .= '施設形態：'.implode(',', (array) $facility)."\r\n"; }
   if($season) { $ldo_mail_body .= '導入時期：'.$season."\r\n"; }
   mb_send_mail('hiro4rock@yahoo.co.jp', ' 【'.$cat.'】', $ldo_mail_body, 'From: info@ai-service.jp' . "\r\n");
+  */
 
 $r_mail_header = '
 この度は、らくらく御膳サイトに、'.$cat.'をいただき、

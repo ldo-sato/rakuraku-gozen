@@ -10,7 +10,7 @@ include_once('../function.php');
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>お申し込みからお届けまで - 高齢者施設向け完全調理済み食材 らくらく御膳</title>
-<meta name="description" content="" />
+<meta name="description" content="高齢者施設・介護施設向け完全調理済み食材「らくらく御膳」のお申し込みからご契約までの流れをご紹介。無料サンプルの送付、お見積り、ご相談、契約までの手順をご案内します。ご相談・お見積りは無料。まずは6人分の無料試食で味や調理の手軽さをお確かめください。" />
 <meta name="keywords" content="" />
 <link rel="stylesheet" id="font-awesome-css"  href="<?php bloginfo('url'); ?>/font-awesome-4.3.0/css/font-awesome.min.css" type="text/css" media="all" />
 <link href="<?php bloginfo('url'); ?>/css/style.css" rel="stylesheet" type="text/css" />

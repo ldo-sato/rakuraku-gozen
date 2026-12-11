@@ -95,7 +95,7 @@ if (
   }
 
   //$to_mail = 'hiro4rock@yahoo.co.jp'; // 送信先メールアドレス
-  $to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp,h.sato@ldo.buzz'; // 送信先メールアドレス
+  $to_mail = 'kosako@ai-service.jp,morinaga@ai-service.jp,okano@ai-service.jp'; // 送信先メールアドレス
   //$from_mail = 'info@ai-service.jp'; // 送信元メールアドレス
   $from_mail = 'kosako@ai-service.jp'; // 送信元メールアドレス
 

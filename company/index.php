@@ -10,7 +10,7 @@ include_once('../function.php');
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>企業情報 - 高齢者施設向け完全調理済み食材 らくらく御膳</title>
-<meta name="description" content="" />
+<meta name="description" content="高齢者施設・介護施設向け完全調理済み食材「らくらく御膳」を提供するアイサービス株式会社の企業情報。広島県尾道市に本社を置く当社の会社概要、所在地、代表者、設立年月日、事業に関する情報をご紹介します。" />
 <meta name="keywords" content="" />
 <link rel="stylesheet" id="font-awesome-css"  href="<?php bloginfo('url'); ?>/font-awesome-4.3.0/css/font-awesome.min.css" type="text/css" media="all" />
 <link href="<?php bloginfo('url'); ?>/css/style.css" rel="stylesheet" type="text/css" />

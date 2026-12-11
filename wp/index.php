@@ -11,7 +11,7 @@ include_once('../function.php');
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>お役立ち資料 - 高齢者施設向け完全調理済み食材 らくらく御膳</title>
-	<meta name="description" content="" />
+	<meta name="description" content="高齢者施設・介護施設向け完全調理済み食材「らくらく御膳」のお役立ち資料を無料ダウンロード。写真付き献立表やサービス紹介、給食コスト比較、厨房の人手不足対策、形態食の運用ガイドなど、施設の食事提供や給食業務の改善に役立つ資料をご用意しています。" />
 	<meta name="keywords" content="" />
 	<link rel="stylesheet" id="font-awesome-css" href="<?php bloginfo('url'); ?>/font-awesome-4.3.0/css/font-awesome.min.css" type="text/css" media="all" />
 	<link href="<?php bloginfo('url'); ?>/css/style.css" rel="stylesheet" type="text/css" />

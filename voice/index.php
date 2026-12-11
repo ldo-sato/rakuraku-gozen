@@ -10,7 +10,7 @@ include_once('../function.php');
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ご利用者様の声 - 高齢者施設向け完全調理済み食材 らくらく御膳</title>
-<meta name="description" content="" />
+<meta name="description" content="高齢者施設・介護施設向け完全調理済み食材「らくらく御膳」の導入事例・お客様の声をご紹介。特養・老人ホーム・グループホームなどでの食事の評判や、調理負担の軽減、残食・食品ロスの削減など、実際に利用された施設の口コミをご覧いただけます。" />
 <meta name="keywords" content="" />
 <link rel="stylesheet" id="font-awesome-css"  href="<?php bloginfo('url'); ?>/font-awesome-4.3.0/css/font-awesome.min.css" type="text/css" media="all" />
 <link href="<?php bloginfo('url'); ?>/css/style.css" rel="stylesheet" type="text/css" />

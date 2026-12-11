@@ -22,7 +22,7 @@
 <div id="footer-contact">
 	<div class="container">
 		<div class="top">「らくらく御膳」に関するお問い合わせはこちら</div>
-		<div class="tel-wrap"><span class="tel"><span class="fa fa-phone"></span> <a href="tel:0120186969">0120-18-6969<span class="ruby1">い～わ</span><span class="ruby2">らくらく</span></a></span><span class="hours">９：００～１８：００</span></div>
+		<div class="tel-wrap"><span class="tel"><span class="fa fa-phone"></span> <a href="tel:0120186969">0120-18-6969<span class="ruby1">い～わ</span><span class="ruby2">らくらく</span></a></span><span class="hours">８：３０～１７：３０</span></div>
 		<div class="staff">【担当者　森永・子迫】</div>
 		<div class="note">● ご相談・お見積は無料です！<br>●ZoomやSkypeでのご相談も可能です。</div>
 		<div class="btn-wrap">
@@ -114,7 +114,7 @@
       <a href="tel:0120186969" data-gtm-click="tap-cta-tel"><span class="fa fa-phone"></span>0120-18-6969<small>（タップして電話）</small></a>
     </div>
     <div class="note">
-      【受付時間】９：００～１８：００<br>【担当者】　森永・子迫・竹内
+      【受付時間】８：３０～１７：３０<br>【担当者】　森永・子迫・竹内
     </div>
     <div class="links">
       <a href="<?php bloginfo('url'); ?>/entry-sample/"><span class="fa fa-arrow-right"></span>フォームから無料試食のお申し込み</a>

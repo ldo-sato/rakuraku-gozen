@@ -10,7 +10,7 @@ include_once('../function.php');
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>よくある質問 - 高齢者施設向け完全調理済み食材 らくらく御膳</title>
-<meta name="description" content="" />
+<meta name="description" content="高齢者施設・介護施設向け完全調理済み食材「らくらく御膳」のよくある質問をご紹介。調理スタッフの人手不足、食数変更、きざみ食・ムース食・やわらか食への対応、賞味期限、配送方法、調理設備など、導入前の疑問にお答えします。" />
 <meta name="keywords" content="" />
 <link rel="stylesheet" id="font-awesome-css"  href="<?php bloginfo('url'); ?>/font-awesome-4.3.0/css/font-awesome.min.css" type="text/css" media="all" />
 <link href="<?php bloginfo('url'); ?>/css/style.css" rel="stylesheet" type="text/css" />
